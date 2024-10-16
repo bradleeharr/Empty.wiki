@@ -1,3 +1,5 @@
+[[How to Use Git]]
+
 Welcome to the Empty wiki!
 
 
